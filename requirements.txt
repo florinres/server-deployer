@@ -1,0 +1,34 @@
+Server Deployer by Rares
+# Server Deployer Requirements
+# These are the following functionalities that this server must implement:
+
+# 1. Server Deployment
+1.1. the application must be able to deploy a jakarta compatibile server
+1.2. the application must be able to start/stop the server
+1.3. the application must be able to deploy a web application to the server(ear, war, jar, rar)
+# 2. Server Management
+2.1 the application must be able to manage the server configuration(domains)
+2.2 the application must be able to identify the server and adapt the command that it uses
+# 3. Server Monitoring
+3.1 the application must be able to monitor the server status
+3.2 the application must be able to monitor the server performance and do statistics
+# 4. Server Logging
+4.1 the application must be able to log server events
+4.2 the application should have a console
+
+GUI requirements
+#This sections describes the requirements for the GUI of the Server Deployer application
+#The requirements above this section demand the following functionalities to be implemented in the GUI:
+# 1. Server Deployment GUI
+Start/Stop buttons for the server
+Path selector for the server
+Artifact selector for the web application to be deployed
+# 2. Server Management GUI
+Auto discovery of domains mean creating a dropdown with the domains
+Auto discovery of server by searching in its directory / Let the user select the server type
+# 3. Server Monitoring GUI
+Server status indicator (running, stopped, etc.)
+Server performance statistics (CPU, memory usage, etc.)
+# 4. Server Logging GUI
+Server console output
+Log viewer for server events

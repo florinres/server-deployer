@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane maxHeight="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="640.0" styleClass="my-background" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="server.deployserver.PrimaryController">
+   <children>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#ff7a21" height="40.0" layoutY="-6.0" stroke="BLACK" strokeType="INSIDE" styleClass="main-rectangle" width="640.0" />
+      <Text fill="WHITE" layoutX="14.0" layoutY="56.0" strokeType="OUTSIDE" strokeWidth="0.0" text="PATH to server" wrappingWidth="379.2983697385204" />
+      <TextField fx:id="pathToServerTextBox" editable="false" layoutX="14.0" layoutY="71.0" />
+      <Button layoutX="285.0" layoutY="71.0" mnemonicParsing="false" text="Start" />
+      <Button layoutX="356.0" layoutY="71.0" mnemonicParsing="false" text="Stop" />
+      <TextField fx:id="pathToDeployableTextBox" editable="false" layoutX="19.0" layoutY="209.0" />
+      <Text fill="WHITE" layoutX="14.0" layoutY="129.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="379.2983697385204" />
+      <Text fill="WHITE" layoutX="19.0" layoutY="195.0" strokeType="OUTSIDE" strokeWidth="0.0" text="PATH to deployable" wrappingWidth="379.2983697385204" />
+      <RadioButton fx:id="warRadioBt" layoutX="311.0" layoutY="214.0" mnemonicParsing="false" onAction="#warRdBtPressed" prefHeight="21.0" prefWidth="71.0" text="WAR" textFill="WHITE" />
+      <RadioButton fx:id="earRadioBt" layoutX="397.0" layoutY="214.0" mnemonicParsing="false" onAction="#earRdBtPressed" prefHeight="21.0" prefWidth="71.0" text="EAR" textFill="WHITE" />
+      <RadioButton fx:id="jarRadioBt" layoutX="468.0" layoutY="214.0" mnemonicParsing="false" onAction="#jarRdBtPressed" prefHeight="21.0" prefWidth="71.0" text="JAR" textFill="WHITE" />
+      <RadioButton fx:id="rarRadioBt" layoutX="531.0" layoutY="214.0" mnemonicParsing="false" onAction="#rarRdBtPressed" prefHeight="21.0" prefWidth="71.0" text="RAR" textFill="WHITE" />
+      <Text fill="WHITE" layoutX="19.0" layoutY="281.0" strokeType="OUTSIDE" strokeWidth="0.0" text="PATH to domains" wrappingWidth="379.2983697385204" />
+      <ListView editable="true" layoutX="19.0" layoutY="296.0" prefHeight="31.0" prefWidth="300.0" />
+      <Line endX="533.0" layoutX="107.0" layoutY="256.0" startX="-107.0" stroke="WHITE" />
+      <Text fill="WHITE" layoutX="14.0" layoutY="129.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Server Type (Optional)" wrappingWidth="379.2983697385204" />
+      <ListView layoutX="14.0" layoutY="139.0" prefHeight="31.0" prefWidth="300.0" />
+      <Button fx:id="selectPathToServer" layoutX="209.0" layoutY="71.0" mnemonicParsing="false" onMouseClicked="#selectPathToServer" prefHeight="20.0" prefWidth="60.0" text="Select" />
+      <Button fx:id="selectPathToDeployable" layoutX="225.0" layoutY="209.0" mnemonicParsing="false" onMouseClicked="#selectPathToServer" prefHeight="20.0" prefWidth="60.0" text="Select" />
+   </children>
+</AnchorPane>
