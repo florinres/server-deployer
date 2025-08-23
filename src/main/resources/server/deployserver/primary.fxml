@@ -3,12 +3,12 @@
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.ListView?>
 <?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.SplitMenuButton?>
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.shape.Line?>
 <?import javafx.scene.shape.Rectangle?>
 <?import javafx.scene.text.Text?>
-
 
 <AnchorPane maxHeight="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="640.0" styleClass="my-background" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="server.deployserver.PrimaryController">
    <children>
@@ -28,8 +28,8 @@
       <ListView editable="true" layoutX="19.0" layoutY="296.0" prefHeight="31.0" prefWidth="300.0" />
       <Line endX="533.0" layoutX="107.0" layoutY="256.0" startX="-107.0" stroke="WHITE" />
       <Text fill="WHITE" layoutX="14.0" layoutY="129.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Server Type (Optional)" wrappingWidth="379.2983697385204" />
-      <ListView layoutX="14.0" layoutY="139.0" prefHeight="31.0" prefWidth="300.0" />
       <Button fx:id="selectPathToServer" layoutX="209.0" layoutY="71.0" mnemonicParsing="false" onMouseClicked="#selectPathToServer" prefHeight="20.0" prefWidth="60.0" text="Select" />
       <Button fx:id="selectPathToDeployable" layoutX="225.0" layoutY="209.0" mnemonicParsing="false" onMouseClicked="#selectPathToServer" prefHeight="20.0" prefWidth="60.0" text="Select" />
+      <SplitMenuButton fx:id="serverTypesMenu" layoutX="14.0" layoutY="139.0" mnemonicParsing="false" prefHeight="31.0" prefWidth="187.0" text="Servers" />
    </children>
 </AnchorPane>
